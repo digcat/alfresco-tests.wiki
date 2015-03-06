@@ -1,4 +1,5 @@
 A bit of background:
+
 There are several layers of testing within Alfresco. It used to be that all testing was done manually - this grew to take months at the end of a development cycle, so we started automating tests. We've got an offshore test team who are going through the backlog of manual tests and are automating them (there is still a bunch of manual tests run for each release). As is often the case, the quality of that off-shored work varies and some of the tests are more fragile than others. All the tests are open source, so you should be able to run them. Michael Suzuki, an engineer based in Maidenhead heads up that team, he did a talk at Summit on it:
 Code: Share-PO project (PO stands for Page Object, and abstracts Share pages into objects): https://github.com/Alfresco/community-edition/tree/master/projects/share-po
 Summit session: https://summit.alfresco.com/london/sessions/testing-strategies-your-alfresco-add-ons
