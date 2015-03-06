@@ -28,4 +28,5 @@ and of course, our recent TTL might be of use if you've not already seen it:
 Video: https://www.youtube.com/watch?v=LvF84-t8O5I
 Slides: http://www.slideshare.net/davidwebstercognite/aikau-testing-tech-talk-live-83-20150204
 
+Thank you to David Webster for providing this information
 
